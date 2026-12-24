@@ -8,14 +8,14 @@
       
       
       
-        <link rel="canonical" href="https://johnvitlin.github.io/DWE-User-Guide-Web/chapters/22-calendar-options/">
+        <link rel="canonical" href="https://johnvitlin.github.io/DWE-User-Guide-Web/chapters/25-report-generation-progress-and-timing/">
       
       
       
-        <link rel="prev" href="../21-dwe-options/">
+        <link rel="prev" href="../24-program-design-and-development-notes/">
       
       
-        <link rel="next" href="../23-program-design-and-development-notes/">
+        <link rel="next" href="../26-appendix/">
       
       
         
@@ -26,7 +26,7 @@
     
     
       
-        <title>22 Calendar Options - Dynamic Web Extended User Guide</title>
+        <title>25 Report generation progress and timing - Dynamic Web Extended User Guide</title>
       
     
     
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              22 Calendar Options
+              25 Report generation progress and timing
             
           </span>
         </div>
@@ -354,14 +354,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-creating-a-dynamic-web-extended-website/" class="md-nav__link">
+      <a href="../05-creating-a-website/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  5 Creating a Dynamic Web Extended website
+  5 Creating a website
 
     
   </span>
@@ -770,14 +770,92 @@
   
   
     <li class="md-nav__item">
-      <a href="../21-dwe-options/" class="md-nav__link">
+      <a href="../21-privacy-and-data-security/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  21 DWE Options
+  21 Privacy and Data Security
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../22-dwe-options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  22 DWE Options
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../23-calendar-options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  23 Calendar Options
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../24-program-design-and-development-notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  24 Program design and development notes
 
     
   </span>
@@ -812,7 +890,7 @@
   <span class="md-ellipsis">
     
   
-  22 Calendar Options
+  25 Report generation progress and timing
 
     
   </span>
@@ -829,7 +907,7 @@
   <span class="md-ellipsis">
     
   
-  22 Calendar Options
+  25 Report generation progress and timing
 
     
   </span>
@@ -855,10 +933,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#include-calendar" class="md-nav__link">
+  <a href="#understanding-the-progress-indicator" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        22.1 Include calendar
+        25.1 Understanding the progress indicator
       </span>
     </span>
   </a>
@@ -866,104 +944,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#first-day-of-week" class="md-nav__link">
+  <a href="#example-timing-output" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        22.2 First day of week
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#birthday-surname" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.3 Birthday surname
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#event-inclusion" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.4 Event inclusion
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calendar-year-range" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5 Calendar year range
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="22.5 Calendar year range">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#default-year-range" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.1 Default year range
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#year-range-validation" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.2 Year-range validation
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#relationship-to-the-living-person-filter" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.3 Relationship to the living-person filter
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calendar-note" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.6 Calendar note
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#further-information" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.7 Further information
+        25.2 Example timing output
       </span>
     </span>
   </a>
@@ -985,66 +969,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-program-design-and-development-notes/" class="md-nav__link">
+      <a href="../26-appendix/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  23 Program design and development notes
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../24-report-generation-progress-and-timing/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  24 Report generation progress and timing
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../25-appendix/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  25 Appendix
+  26 Appendix
 
     
   </span>
@@ -1097,10 +1029,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#include-calendar" class="md-nav__link">
+  <a href="#understanding-the-progress-indicator" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        22.1 Include calendar
+        25.1 Understanding the progress indicator
       </span>
     </span>
   </a>
@@ -1108,104 +1040,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#first-day-of-week" class="md-nav__link">
+  <a href="#example-timing-output" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        22.2 First day of week
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#birthday-surname" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.3 Birthday surname
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#event-inclusion" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.4 Event inclusion
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calendar-year-range" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5 Calendar year range
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="22.5 Calendar year range">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#default-year-range" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.1 Default year range
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#year-range-validation" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.2 Year-range validation
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#relationship-to-the-living-person-filter" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.5.3 Relationship to the living-person filter
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#calendar-note" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.6 Calendar note
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#further-information" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        22.7 Further information
+        25.2 Example timing output
       </span>
     </span>
   </a>
@@ -1237,106 +1075,80 @@
                   
 
 
-<h1 id="calendar-options">22 Calendar Options<a class="headerlink" href="#calendar-options" title="Permanent link">&para;</a></h1>
+<h1 id="report-generation-progress-and-timing">25 Report generation progress and timing<a class="headerlink" href="#report-generation-progress-and-timing" title="Permanent link">&para;</a></h1>
 <p>☑ For creators ☐ For visitors</p>
-<p>DWE adds a <strong>Calendar Options</strong> tab to the report’s options tabs. It defines the Calendar page included in a DWE website. The calendar displays days of the year, and for each day it can show the events that occurred on that day.</p>
-<p>The Calendar is optional.</p>
+<p>When you click <strong>OK</strong> to generate a report, <em>Dynamic Web Extended</em> (DWE) displays a progress dialog showing the stages of report generation and the overall percentage completed.</p>
+<p>DWE also measures the elapsed time for each stage. These timings are written to the console and can be viewed if Gramps was started from a command-line console. The timing information is primarily intended for technical diagnosis and performance analysis.</p>
+<h2 id="understanding-the-progress-indicator">25.1 Understanding the progress indicator<a class="headerlink" href="#understanding-the-progress-indicator" title="Permanent link">&para;</a></h2>
+<p>The amount of processing required varies considerably between family trees. For example, a tree containing many media files may spend substantial time copying images and generating thumbnails, while another tree may contain thousands of sources or citations.</p>
+<p>The progress indicator does not analyse those differences; it just uses fixed estimates for the different stages. Consequently, the progress bar may advance quickly during some stages and more slowly during others. The percentage displayed is only an estimate of the work completed.</p>
+<p>During particularly long operations, Windows may display a message indicating that <strong>"Gramps is not responding"</strong>. This can occur when Gramps is busy processing data and is temporarily unable to respond to Windows. The message will often disappear when processing continues. It does not necessarily indicate that Gramps has stopped working.</p>
+<h2 id="example-timing-output">25.2 Example timing output<a class="headerlink" href="#example-timing-output" title="Permanent link">&para;</a></h2>
+<p>The following example shows the timing information produced during the generation of a website:</p>
 <ul>
 <li>
-<p>The website creator determines which event types are included, the historical year range, and some other display settings.</p>
+<p>DWE TIMING: Building object dictionaries...: 0.088 seconds</p>
 </li>
 <li>
-<p>Visitors can explore the events included in the generated website but cannot change the creator's configuration.</p>
+<p>DWE TIMING: Sorting object dictionaries...: 0.009 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Preparing website files...: 0.357 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting individuals...: 0.334 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting families...: 0.023 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting Calendar data...: 0.015 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting notable records...: 0.059 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting sources...: 0.001 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting citations...: 0.000 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting repositories...: 0.001 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting places...: 0.012 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Exporting media...: 0.028 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Building surname index...: 0.007 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Generating HTML pages...: 0.074 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Generating GENDEX index...: 0.000 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Generating GEDCOM for Tree Viewer...: 0.030 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Preparing local viewing files...: 0.004 seconds</p>
+</li>
+<li>
+<p>DWE TIMING: Creating website archive...: 0.000 seconds</p>
+</li>
+<li>
+<p>DWE PROGRESS: 100/100 units completed</p>
+</li>
+<li>
+<p>DWE TIMING: TOTAL report generation: 1.155 seconds</p>
 </li>
 </ul>
-<figure>
-<img src="../../media/image51.png" />
-<figcaption><p>Figure 40 - Calendar options</p></figcaption>
-</figure>
-
-<h2 id="include-calendar">22.1 Include calendar<a class="headerlink" href="#include-calendar" title="Permanent link">&para;</a></h2>
-<p>Enables the Calendar page in the generated website. When this option is disabled, the Calendar page is omitted from the generated website, and the remaining calendar-specific options are disabled.</p>
-<h2 id="first-day-of-week">22.2 First day of week<a class="headerlink" href="#first-day-of-week" title="Permanent link">&para;</a></h2>
-<p>Determines which weekday appears at the beginning of each calendar week.</p>
-<p>The Calendar uses the current year to determine the weekday positions of dates, independently of the selected first day of the week.</p>
-<h2 id="birthday-surname">22.3 Birthday surname<a class="headerlink" href="#birthday-surname" title="Permanent link">&para;</a></h2>
-<p>This option determines which surname is displayed for women in Calendar birth entries. This option does not affect the surname displayed for men.</p>
-<ul>
-<li>
-<p><strong>Own surname</strong> — Uses the woman's own primary name as recorded in Gramps.</p>
-</li>
-<li>
-<p><strong>Husband's surname (first family)</strong> — Uses the surname of the husband in her first listed family.</p>
-</li>
-<li>
-<p><strong>Husband's surname (last family)</strong> — Uses the surname of the husband in her last listed family.</p>
-</li>
-</ul>
-<p>First and last family refer to the order of families recorded in Gramps, not necessarily the chronological order of marriages.</p>
-<p>If a woman has a Married name recorded in Gramps, that name takes precedence over the selected husband's surname.</p>
-<p>The husband's surname is taken from his primary name in Gramps when the report is generated. If the selected family or husband is unavailable, the woman's own primary name is used.</p>
-<p>This option applies only to birth entries. Marriage and death entries use the individuals' primary names.</p>
-<h2 id="event-inclusion">22.4 Event inclusion<a class="headerlink" href="#event-inclusion" title="Permanent link">&para;</a></h2>
-<p>Three options determine which event types are included:</p>
-<ul>
-<li>
-<p><strong>Include birthdays</strong> — Include birth events.</p>
-</li>
-<li>
-<p><strong>Include marriages</strong> — Include marriage events.</p>
-</li>
-<li>
-<p><strong>Include death dates</strong> — Include death events.</p>
-</li>
-</ul>
-<p>The options can be selected independently. Only the selected event types are exported to the Calendar.</p>
-<h2 id="calendar-year-range">22.5 Calendar year range<a class="headerlink" href="#calendar-year-range" title="Permanent link">&para;</a></h2>
-<p>Two options determine the range of historical event years included in the Calendar:</p>
-<ul>
-<li>
-<p><strong>Show data from start of year</strong></p>
-<ul>
-<li>
-<p>The earliest year to include</p>
-</li>
-<li>
-<p>defaults to the current year minus the Gramps maximum probable living age, as defined in the Gramps configuration.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Show data to end of year</strong></p>
-<ul>
-<li>
-<p>The latest year to include</p>
-</li>
-<li>
-<p>defaults to the current year.</p>
-</li>
-</ul>
-</li>
-</ul>
-<p>Both boundary years are included.</p>
-<p>For example, setting the starting year to 1850 and the ending year to 1950 includes eligible events dated from 1 January 1850 through 31 December 1950.</p>
-<h3 id="default-year-range">22.5.1 Default year range<a class="headerlink" href="#default-year-range" title="Permanent link">&para;</a></h3>
-<p>Year values can be changed to include earlier historical events or future-dated events.</p>
-<p>If new year values are entered then Gramps remembers the change the next time the report options are opened, it does not replace them with the defaults.</p>
-<h3 id="year-range-validation">22.5.2 Year-range validation<a class="headerlink" href="#year-range-validation" title="Permanent link">&para;</a></h3>
-<p>The starting year must not be later than the ending year.</p>
-<p>If the starting year exceeds the ending year, DWE displays an error message and does not generate the report until the range is corrected.</p>
-<h3 id="relationship-to-the-living-person-filter">22.5.3 Relationship to the living-person filter<a class="headerlink" href="#relationship-to-the-living-person-filter" title="Permanent link">&para;</a></h3>
-<p>The year range determines which events are included in the generated Calendar.</p>
-<p>The visitor's <strong>Living people only / All people</strong> selection determines which of those events are displayed.</p>
-<p>These are independent filters.</p>
-<p>For example, a person born in 1850 with no recorded death date may be excluded from the Living people only display because Gramps considers the person unlikely to be alive, even though their birth event falls within the configured year range.</p>
-<h2 id="calendar-note">22.6 Calendar note<a class="headerlink" href="#calendar-note" title="Permanent link">&para;</a></h2>
-<p>The <strong>Calendar note</strong> option allows the website creator to select an existing Gramps note containing explanatory information about the Calendar.</p>
-<p>When a note is selected and contains text, it is displayed in an expandable <strong>About...</strong> section above the Calendar heading.</p>
-<p>The note supports DWE's existing Gramps text formatting and Markdown processing.</p>
-<p>If no note is selected, the About section is omitted.</p>
-<p>The website creator can use the note to explain the Calendar's purpose, the information included, or any conventions specific to the family history. An example Calendar Note is included in the Appendix.</p>
-<h2 id="further-information">22.7 Further information<a class="headerlink" href="#further-information" title="Permanent link">&para;</a></h2>
-<p>For details of the Calendar display, visitor controls, event popups, date handling and privacy restrictions, see chapter <a href="../19-calendar/#calendar">19</a> <a href="../19-calendar/#calendar">Calendar</a> in this guide.</p>
+<p>In this example, exporting individuals, media and sources accounted for much of the processing time. Some stages, such as website archiving, are optional. If not enabled the timing is still shown.</p>
+<p>The actual timings depend on the size and contents of the family tree, the report options selected, and the performance of the computer and its storage devices.</p>
 
 
 
@@ -1376,7 +1188,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../21-dwe-options/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21 DWE Options">
+          <a href="../24-program-design-and-development-notes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 24 Program design and development notes">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
@@ -1386,20 +1198,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                21 DWE Options
+                24 Program design and development notes
               </div>
             </div>
           </a>
         
         
           
-          <a href="../23-program-design-and-development-notes/" class="md-footer__link md-footer__link--next" aria-label="Next: 23 Program design and development notes">
+          <a href="../26-appendix/" class="md-footer__link md-footer__link--next" aria-label="Next: 26 Appendix">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                23 Program design and development notes
+                26 Appendix
               </div>
             </div>
             <div class="md-footer__button md-icon">

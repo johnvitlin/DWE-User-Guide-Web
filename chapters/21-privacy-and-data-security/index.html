@@ -1,0 +1,1487 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://johnvitlin.github.io/DWE-User-Guide-Web/chapters/21-privacy-and-data-security/">
+      
+      
+      
+        <link rel="prev" href="../20-other-enhancements/">
+      
+      
+        <link rel="next" href="../22-dwe-options/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>21 Privacy and Data Security - Dynamic Web Extended User Guide</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Dynamic Web Extended User Guide" class="md-header__button md-logo" aria-label="Dynamic Web Extended User Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Dynamic Web Extended User Guide
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              21 Privacy and Data Security
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Dynamic Web Extended User Guide" class="md-nav__button md-logo" aria-label="Dynamic Web Extended User Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Dynamic Web Extended User Guide
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Home
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  1 Introduction
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-main-features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  2 Main features
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  3 History
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-installing-dynamic-web-extended/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  4 Installing Dynamic Web Extended
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-creating-a-website/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  5 Creating a website
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-person-pages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  6 Person pages
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  7 Events
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-lifespans/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  8 Lifespans
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-citations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  9 Citations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-tree-viewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  10 Tree Viewer
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-tracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  11 Tracking
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-why-me/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  12 Why Me
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13-story/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  13 Story
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-clarifying-multiple-families/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  14 Clarifying multiple families
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15-local-labels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  15 Local Labels
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16-about-page-for-website/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  16 About page for website
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../17-website-themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  17 Website Themes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../18-statistics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  18 Statistics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../19-calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  19 Calendar
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../20-other-enhancements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  20 Other enhancements
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  21 Privacy and Data Security
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  21 Privacy and Data Security
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#selecting-information-for-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.1 Selecting information for export
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-contained-in-generated-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.2 Information contained in generated websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tree-viewer-and-gedcom-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.3 Tree Viewer and GEDCOM files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#regenerating-existing-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.4 Regenerating existing websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-services-and-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5 External services and resources
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="21.5 External services and resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#locally-provided-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.1 Locally provided resources
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.2 Maps
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analytics" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.3 Analytics
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-links-and-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.4 External links and resources
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#viewing-websites-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.6 Viewing websites locally
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#publishing-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.7 Publishing websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#upgrading-dwe" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.8 Upgrading DWE
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../22-dwe-options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  22 DWE Options
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../23-calendar-options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  23 Calendar Options
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../24-program-design-and-development-notes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  24 Program design and development notes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../25-report-generation-progress-and-timing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  25 Report generation progress and timing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../26-appendix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  26 Appendix
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#selecting-information-for-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.1 Selecting information for export
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-contained-in-generated-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.2 Information contained in generated websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tree-viewer-and-gedcom-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.3 Tree Viewer and GEDCOM files
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#regenerating-existing-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.4 Regenerating existing websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-services-and-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5 External services and resources
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="21.5 External services and resources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#locally-provided-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.1 Locally provided resources
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.2 Maps
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analytics" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.3 Analytics
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-links-and-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.5.4 External links and resources
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#viewing-websites-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.6 Viewing websites locally
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#publishing-websites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.7 Publishing websites
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#upgrading-dwe" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        21.8 Upgrading DWE
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="privacy-and-data-security">21 Privacy and Data Security<a class="headerlink" href="#privacy-and-data-security" title="Permanent link">&para;</a></h1>
+<p>☑ For creators ☐ For visitors</p>
+<p>DWE generates a website from information held in a Gramps family tree. Such information can contain personal and sensitive information, for example information relating to living people.</p>
+<p>This chapter explains how DWE handles exported information, the privacy implications of generated website files, the Tree Viewer, external services and the regeneration and publication of websites.</p>
+<p>‘Exported information' means information that will be visible or available in the generated website.</p>
+<h2 id="selecting-information-for-export">21.1 Selecting information for export<a class="headerlink" href="#selecting-information-for-export" title="Permanent link">&para;</a></h2>
+<p>Various DWE report generator tabs include selectors for controlling exported information. The selectors should be reviewed before generating a website, particularly when the website is intended for public access.</p>
+<p><strong>Report</strong> tab:</p>
+<ul>
+<li>Filters that determine the selection of people for the report. Set the <strong>Filter</strong> and <strong>Filter Person</strong> selectors.</li>
+</ul>
+<p><strong>Privacy</strong> tab:</p>
+<ul>
+<li>
+<p>The handling of information relating to living people. Set the <strong>Living People</strong> selector.</p>
+</li>
+<li>
+<p>Whether records marked as private in Gramps are exported. Set the <strong>Include data marked private</strong> selector.</p>
+</li>
+<li>
+<p>Whether notes are exported. Set the <strong>Export notes</strong> selector.</p>
+</li>
+<li>
+<p>Whether sources and citations are exported. Set the <strong>Export sources</strong> selector. When sources are excluded, citations and repositories are also excluded.</p>
+</li>
+<li>
+<p>Whether addresses are exported. Set the <strong>Export addresses</strong> selector.</p>
+</li>
+</ul>
+<p><strong>Options</strong> tab:</p>
+<ul>
+<li>Whether images and other media are exported. Set the <strong>Include images and media</strong> selector.</li>
+</ul>
+<p>Selectors controlling the inclusion of <em>pages</em> such as family, place or repository pages do not by themselves exclude information relating to those records from the generated website. Information from these records may still be displayed on other pages.</p>
+<p>Similarly, options controlling the visibility of sections or elements of a page do not necessarily prevent the underlying information from being exported.</p>
+<h2 id="information-contained-in-generated-websites">21.2 Information contained in generated websites<a class="headerlink" href="#information-contained-in-generated-websites" title="Permanent link">&para;</a></h2>
+<p>A DWE website consists of HTML pages, JavaScript files, data files, stylesheets and other resources. The data files contain information used by the website to construct pages and provide facilities such as searching, navigation, charts and statistics.</p>
+<p>During normal use of a DWE website, visitors interact with the information through the site pages and navigation facilities provided by DWE. Visitors familiar with web technologies may also access the underlying data files directly and examine information that is not immediately visible on a displayed page.</p>
+<h2 id="tree-viewer-and-gedcom-files">21.3 Tree Viewer and GEDCOM files<a class="headerlink" href="#tree-viewer-and-gedcom-files" title="Permanent link">&para;</a></h2>
+<p>Tree Viewer uses a GEDCOM file that is generated by DWE using the Gramps GEDCOM writer. The inclusion and exclusion settings for exported information also apply to the GEDCOM export.</p>
+<p>When <strong>Include Tree Viewer</strong> is enabled, the GEDCOM file (gedcom.ged) is created in the root directory of the generated website. Website creators who do not wish to distribute a GEDCOM file should disable <strong>Include Tree Viewer</strong>.</p>
+<p>The GEDCOM file does not include all the data used in the displayed website. The website data and the GEDCOM file serve different purposes and use different data formats. They are not intended to be identical representations of the family tree.</p>
+<p>The GEDCOM generator may reformat geographic place information into GEDCOM addresses. These are distinct from Gramps Address records, which are subject to the <strong>Export addresses</strong> option.</p>
+<h2 id="regenerating-existing-websites">21.4 Regenerating existing websites<a class="headerlink" href="#regenerating-existing-websites" title="Permanent link">&para;</a></h2>
+<p>DWE websites can be regenerated in an existing output directory. When export settings are changed, files from an earlier generation may remain in the output directory, so it is recommended that the website be generated in a new or empty output directory.</p>
+<p>When <strong>Include Tree Viewer</strong> is disabled, DWE automatically removes the previously generated GEDCOM file and Tree Viewer directory from the output directory.</p>
+<p>When replacing a published website, website creators should ensure that files from earlier versions of the website that are no longer required are removed from the web server.</p>
+<h2 id="external-services-and-resources">21.5 External services and resources<a class="headerlink" href="#external-services-and-resources" title="Permanent link">&para;</a></h2>
+<h3 id="locally-provided-resources">21.5.1 Locally provided resources<a class="headerlink" href="#locally-provided-resources" title="Permanent link">&para;</a></h3>
+<p>DWE incorporates software libraries required for charts, maps, Tree Viewer and other website facilities within the generated website. These include <em>Vega</em>, <em>Vega-Lite</em>, <em>Vega-Embed</em>, <em>OpenLayers</em> and <em>Topola Viewer</em>, together with their associated resources and licence information. The fonts used by the Tree Viewer are also provided locally.</p>
+<h3 id="maps">21.5.2 Maps<a class="headerlink" href="#maps" title="Permanent link">&para;</a></h3>
+<p>When a map is displayed, the visitor's browser may communicate with external map services, such as OpenStreetMap or Google Maps, to obtain map information. Such requests may disclose the visitor's IP address and information about the geographic area being displayed.</p>
+<h3 id="analytics">21.5.3 Analytics<a class="headerlink" href="#analytics" title="Permanent link">&para;</a></h3>
+<p>DWE does not include website visitor tracking or analytics facilities. Google Analytics is disabled in the version of Topola Viewer included with DWE.</p>
+<h3 id="external-links-and-resources">21.5.4 External links and resources<a class="headerlink" href="#external-links-and-resources" title="Permanent link">&para;</a></h3>
+<p>Genealogical information and website content provided by the website creator may contain links to external websites or references to externally hosted resources. For example, a Person note might include a URL to another website.</p>
+<p>Accessing these websites or loading these resources may result in communication with external services.</p>
+<h2 id="viewing-websites-locally">21.6 Viewing websites locally<a class="headerlink" href="#viewing-websites-locally" title="Permanent link">&para;</a></h2>
+<p>DWE provides facilities for viewing a generated website locally without publishing it to a web server.</p>
+<p>The local viewing facilities do not upload the website or its genealogical information to an external service. However, external services and resources described above may still be accessed when viewing a website locally.</p>
+<h2 id="publishing-websites">21.7 Publishing websites<a class="headerlink" href="#publishing-websites" title="Permanent link">&para;</a></h2>
+<p>DWE does not provide visitor authentication or access controls for individual genealogical records. Any restrictions on access to the website must be provided by the hosting environment.</p>
+<p>Website creators should consider the intended audience and review the exported information before publishing a website. The review should consider the information contained in the generated data files, and the GEDCOM file if the Tree Viewer is included.</p>
+<h2 id="upgrading-dwe">21.8 Upgrading DWE<a class="headerlink" href="#upgrading-dwe" title="Permanent link">&para;</a></h2>
+<p>New versions of DWE can include improvements to the handling of exported information and the use of external services. After upgrading, website creators should review their existing saved report settings, including privacy settings, as previously selected settings may be retained.</p>
+<p>Upgrading DWE does not change previously generated websites. To benefit from privacy improvements in a newer version of DWE, existing websites should be regenerated. See also Chapter <a href="../05-creating-a-website/#creating-a-website">5</a> <a href="../05-creating-a-website/#creating-a-website">Creating a website</a>.</p>
+<p>Note that versions of DWE prior to 0.3.8 did not correctly apply the Person filter to the GEDCOM export.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../20-other-enhancements/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20 Other enhancements">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                20 Other enhancements
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../22-dwe-options/" class="md-footer__link md-footer__link--next" aria-label="Next: 22 DWE Options">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                22 DWE Options
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+    
+  </body>
+</html>

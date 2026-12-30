@@ -12,9 +12,8 @@ Use either of these methods:
 
 ## About Dynamic Web Extended
 
-For information about DWE, addon installation instructions
-and the PDF edition of the User Guide, visit the
-[DWE-Addons repository](https://github.com/johnvitlin/DWE-Addons).
+For information about DWE and addon installation instructions,
+visit the [DWE-Addons repository](https://github.com/johnvitlin/DWE-Addons).
 
 This repository contains the generated website guide,
 not the DWE addon itself.
